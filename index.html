@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Horizons STEM Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>NEW HORIZONS NURSERY & PRIMARY SCHOOL</h1>
+<h2>STEM QUIZ COMPETITION</h2>
+</header>
+
+<div id="home">
+<div class="classes"></div>
+</div>
+
+<div id="board" class="hidden">
+<button onclick="goHome()">Home</button>
+<h2 id="classTitle"></h2>
+<div class="scoreboard">
+Class A: <span id="scoreA">0</span> |
+Class B: <span id="scoreB">0</span>
+</div>
+<div id="questionGrid"></div>
+</div>
+
+<div id="questionModal" class="hidden">
+<h2 id="qNumber"></h2>
+<div id="timer">20</div>
+<h3 id="questionText"></h3>
+<div id="options"></div>
+<div id="result"></div>
+<button onclick="award('A')">+1 Class A</button>
+<button onclick="award('B')">+1 Class B</button>
+<button onclick="closeQuestion()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

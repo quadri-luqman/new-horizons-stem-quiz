@@ -1,0 +1,9 @@
+
+body{font-family:Arial,sans-serif;text-align:center;background:#0b2f6b;color:white}
+.hidden{display:none}
+.classes button,.qbtn,button{padding:12px;margin:6px;font-size:18px}
+#questionGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:700px;margin:auto}
+.qbtn.used{background:gray}
+#questionModal{position:fixed;inset:5%;background:white;color:black;padding:20px;overflow:auto}
+#timer{font-size:40px;color:red}
+.option{display:block;margin:10px;padding:10px;border:1px solid #ccc;cursor:pointer}
